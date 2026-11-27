@@ -11,4 +11,4 @@ My multicultural upbringing has shaped my people-centered approach to problem-so
 Fun Facts:
  - I used to be a D1 Football Player
  - I got 7th place, out of 22, in my first Cribbage tournament
- - Hobbies: Sports Photography, Lifting Weights, Hiking, Video Games
+ - Hobbies: Sports Photography, Lifting Weights, Hiking, Video/Board Games
